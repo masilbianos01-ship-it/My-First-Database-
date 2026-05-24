@@ -1,2 +1,5 @@
 # My-First-Database-
-This My Fisrst Database For Business
+
+Αυτή είναι η πρώτη βάση δεδομένων για επιχειρήσεις
+
+This is my first database for business.
